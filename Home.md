@@ -28,12 +28,15 @@ SET UP NEXT SPRINT
 
 STAND UP MEETING
 
-      - Attendance: Is member1,..., memberN here?
+      - Good morning, team!Is member1,..., memberN here?
       - Great, everyone's here! / Shame on memberX. Please pass on my shame to them.
+               - If this is the 3rd time memberX is late: "It is the third time they have been late or absent."
+
       - The sprint ends in (currentSprintEnd - currentDayInSprint) days.
+      - You have numberOfTasksLeft tasks to do in this sprint.
+
       - What did member1, ..., memberN do yesterday?
-      - How are these tasks on memberX's trello boards going?
+      - Member1, ..., MemberN, what are you going to do today?
+      - What are the blockers facing you guys?
+
       - MemberX, I notice that you have no tasks on your task list. Well done / care to explain?
-      - Want me to set that task as completed?
-
-
