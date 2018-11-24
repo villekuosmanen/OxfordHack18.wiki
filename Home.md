@@ -33,7 +33,7 @@ STAND UP MEETING
                - If this is the 3rd time memberX is late: "It is the third time they have been late or absent."
 
       - The sprint ends in (currentSprintEnd - currentDayInSprint) days.
-      - You have numberOfTasksLeft tasks to do in this sprint.
+      - You have numberOfTasksLeft tasks to do in this sprint. Feeling confident?
 
       - What did member1, ..., memberN do yesterday?
       - Member1, ..., MemberN, what are you going to do today?
