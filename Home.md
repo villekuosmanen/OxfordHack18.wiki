@@ -5,7 +5,7 @@ User: Alexa, launch Scrum Master?
 
       IF PROJECTNAME RECOGNISED
       - So you want to work on project_name. 
-      - If sprint ended yesterday, set up new sprint. 
+      - If no sprint currently running -> set up sprint
       - Else: I think it's time for a stand up meeting. -> stand up meeting
       ELSE
       - -> set up project
