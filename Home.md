@@ -3,9 +3,12 @@ User: Alexa, launch Scrum Master?
 - Hey guys. Here I am, Alexa, your Scrum Master. What's your project?
   <say existing project name to load project or say other to make new project>
 
-      - So you want to work on Project1. -> stand up meeting
-      OR
-      - Please confirm the name of your new project. -> set up project
+      IF PROJECTNAME RECOGNISED
+      - So you want to work on project_name. 
+      - If sprint ended yesterday, set up new sprint. 
+      - Else: I think it's time for a stand up meeting. -> stand up meeting
+      ELSE
+      - -> set up project
 
 SET UP PROJECT
 
