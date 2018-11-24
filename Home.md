@@ -1,4 +1,6 @@
-- Hey guys. I'm Alexa, your Scrum Master. What's your project?
+User: Alexa, where's my scrum master?
+
+- Hey guys. Here I am, Alexa, your Scrum Master. What's your project?
   <say existing project name to load project or say other to make new project>
 
       - So you want to work on Project1. -> stand up meeting
@@ -6,11 +8,11 @@
       - Please confirm the name of your new project. -> set up project
 
 SET UP PROJECT
- - Project name?
- - I'm the team leader. But who are my followers? How many of you are there?
+ - Please confirm the name of the project. Wow, that's a great name!
+ - So I'm the team master. But who are my subjects? How many of you are there?
    - Great. Who's the first/second/third/etc. follower? 
- - When's the project due?
- - Please tell me a user story
+ - And when is projectName due?
+ - Please tell me a nice user story.
 
 STAND UP MEETING
 
