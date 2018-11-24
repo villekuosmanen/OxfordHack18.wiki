@@ -1,6 +1,9 @@
 - Hey guys. I'm Alexa, your Scrum Master. What's your project?
   <say existing project name to load project or say other to make new project>
-- So you want to work on Project1./Please confirm the name of your new project. -> set up project
+
+      - So you want to work on Project1. -> stand up meeting
+      OR
+      - Please confirm the name of your new project. -> set up project
 
 SET UP PROJECT
 - Project name?
