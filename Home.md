@@ -19,10 +19,10 @@ SET UP PROJECT
               Cool. 
 
 SET UP NEXT SPRINT
-       - Which user stories?
+      - Which user stories?
             - Who will implement this story?
-       - How long is this sprint?
-       - Good luck, team.
+      - How long is this sprint?
+      - Good luck, team.
 
 STAND UP MEETING
 
