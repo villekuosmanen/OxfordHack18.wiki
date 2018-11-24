@@ -1,4 +1,4 @@
-User: Alexa, where's my scrum master?
+User: Alexa, launch Scrum Master?
 
 - Hey guys. Here I am, Alexa, your Scrum Master. What's your project?
   <say existing project name to load project or say other to make new project>
